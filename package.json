@@ -1,0 +1,25 @@
+{
+  "name": "cypress-cucumber-saucedemo",
+  "version": "1.0.0",
+  "description": "Cypress + Cucumber BDD tests for SauceDemo login",
+  "main": "index.js",
+  "scripts": {
+    "test": "cypress run",
+    "test:headed": "cypress run --headed",
+    "cy:open": "cypress open"
+  },
+  "keywords": [
+    "cypress",
+    "cucumber",
+    "bdd",
+    "testing"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@badeball/cypress-cucumber-preprocessor": "^20.0.0",
+    "@bahmutov/cypress-esbuild-preprocessor": "^2.2.0",
+    "cypress": "^13.6.0",
+    "esbuild": "^0.19.0"
+  }
+}
